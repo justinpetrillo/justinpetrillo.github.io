@@ -164,7 +164,7 @@
     .app-project h3 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.04em; line-height: 1.12; }
     .app-project h4 { margin-top: 2rem; }
     .app-project > p, .app-project li, .reading p { max-width: 86ch; }
-    .app-project li strong { color: var(--white); }
+    .app-project p strong, .app-project li strong { color: var(--white); }
     .reading { margin-top: 1.6rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.18); }
     .reading summary { color: var(--sky); cursor: pointer; font-weight: 700; }
     .reading summary:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
@@ -273,7 +273,7 @@
         <div>
           <p class="eyebrow">Justin Petrillo · Computational social science &amp; AI</p>
           <h1>Reimagining how we organize ourselves with AI.</h1>
-          <p class="hero-copy">How do people come to recognize a private hardship as a public problem? I’m building Lifeworld System to explore how AI could help those affected find one another, deliberate, and create institutions to prevent the harm from recurring.</p>
+          <p class="hero-copy">How do people come to recognize a private hardship as a public problem? My independent research explores how AI could help people form a public, deliberate across differences, and create institutions they can hold to account.</p>
           <div class="actions">
             <a class="button primary" href="#research">Explore Lifeworld System</a>
             <a class="button secondary" href="#work">Professional work</a>
@@ -328,14 +328,15 @@
         <div class="section-head">
           <p class="kicker">Independent research</p>
           <h2>AI and the formation of publics</h2>
-          <p class="section-intro">Most voting systems begin with a constituency and a set of choices. My interest in mass democracy begins earlier: how do people discover what they have in common, decide who is affected, and formulate the choices themselves?</p>
+          <p class="section-intro">My senior thesis at Yale modeled how information changes as it moves through a democracy. I’ve pursued one question ever since: what happens to a person’s account of an experience as it becomes a public claim and, eventually, a basis for collective action?</p>
         </div>
         <div class="research-grid">
           <article class="research-card app-project" id="lifeworld-system">
             <p class="paper-status">Working prototype · Computational democracy</p>
             <h3>Lifeworld System</h3>
-            <p>My fieldwork on violence and migration in Honduras exposed a problem of measurement. A survey can record both threats and loss of income as reasons for leaving. It can miss the relationship between them: a threat may have made it impossible to keep working.</p>
-            <p>At ALMA, I designed a branching survey to capture those relationships. Lifeworld extends that work from individual interviews to collective inquiry. Can people use patterns across their accounts to investigate whether the same institution has failed them in different ways?</p>
+            <p>Lifeworld brings together two lines of inquiry I pursued over five years across two ventures. At Mimely, I explored how people experiencing isolation or distress could interpret their experiences with trusted peers. At ALMA, I worked on how returning migrants in Honduras could coordinate support across institutions.</p>
+            <p>My fieldwork in Honduras brought the two questions together. A survey can record both threats and loss of income as reasons for migration. It can miss the relationship between them: a threat may have made it impossible to keep working.</p>
+            <p>I designed a branching survey at ALMA to capture those relationships. Lifeworld extends it to a problem of mass democracy: <strong>how can people who encounter the same institutional failure separately discover one another and organize to change it?</strong></p>
             <h4>Mapping the lifeworld</h4>
             <p>Where <a href="https://arxiv.org/abs/2306.11932">Polis</a> groups participants by how they vote on statements, Lifeworld compares the reasons people give in their own accounts.</p>
             <ul class="research-list">
@@ -360,7 +361,7 @@
             <p>Drawing on Gunther Teubner’s <a href="https://www.cambridge.org/core/journals/law-and-society-review/article/abs/substantive-and-reflexive-elements-in-modern-law/A134A0835C4C3BDFB06F95B93705BFA5">theory of reflexive law</a>, I ask how those most affected by institutional failures can design new ways of governing themselves. If an intervention reproduces the harm it was meant to prevent, participants should be able to revisit the diagnosis and change the very rules that determined who had a voice and who could act.</p>
             <h4>Intellectual foundations</h4>
             <p>At The New School for Social Research, Andrew Arato advised my master’s thesis on the political economy of violence and migration in Honduras. Lifeworld draws on Jürgen Habermas’s work on communicative action and the <a href="https://mitpress.mit.edu/9780262581080/the-structural-transformation-of-the-public-sphere/">public sphere</a>, and on Jean L. Cohen and Andrew Arato’s account of <a href="https://mitpress.mit.edu/9780262031776/civil-society-and-political-theory/">civil society</a> as a site of democratic self-organization.</p>
-            <p>The project also builds on my undergraduate thesis at Yale and my work at CUNY testing a tool for principal component analysis in phylogenetic tree space. The computational question I carried forward is how to compare branching structures without losing the relationships that distinguish them.</p>
+            <p>At CUNY, I tested a tool for principal component analysis in phylogenetic tree space. That work left me with a computational question: how can we compare branching structures without losing the relationships that distinguish them?</p>
             <details class="reading">
               <summary>Further reading on the lifeworld and publics</summary>
               <p>David Hyder and Hans-Jörg Rheinberger’s edited volume <a href="https://academic.oup.com/stanford-scholarship-online/book/16915"><cite>Science and the Life-World</cite></a> revisits Husserl’s inquiry into the relation between scientific abstraction and everyday experience. For Lifeworld, the question is what happens when the categories a model extracts from an interview begin to stand in for the experience they describe.</p>
@@ -405,7 +406,7 @@
         </article>
         <article class="case half startup" id="alma">
           <h3>ALMA Foundation</h3>
-          <p>I co-founded a nonprofit focused on the reintegration of returning migrants in Honduras. I developed partnerships, designed a branching survey, and proposed a platform for coordinating support.</p>
+          <p>I co-founded ALMA and worked with health specialists and engineers on a reintegration program for returning migrants in Honduras. I developed partnerships and designed a system for coordinating intake and services.</p>
           <a class="text-link" href="https://www.foundationalma.org/">Project website <span aria-hidden="true">↗</span></a>
         </article>
       </div>
