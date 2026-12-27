@@ -184,7 +184,7 @@
     }
     .research-card p { color: #b8c5d8; }
     .research-card a { color: var(--sky); text-underline-offset: 4px; font-weight: 720; }
-    .paper-status { margin: 0 0 13px !important; color: var(--orange) !important; font-size: .74rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
+    .paper-status { margin: 0 0 13px !important; color: var(--orange) !important; font-size: .875rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
     .research-list { margin: 22px 0 0; padding: 0; list-style: none; }
     .research-list li { padding: 15px 0; border-top: 1px solid rgba(255,255,255,.12); color: #d6deeb; }
     .product-demo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
@@ -369,27 +369,31 @@
               <p>Christopher Le Dantec and Carl DiSalvo’s <a href="https://doi.org/10.1177/0306312712471581">work on the formation of publics</a> asks how participatory design can help a public come into being. That question changes what we ask of software: can it help people organize around a problem they have yet to name?</p>
             </details>
           </article>
-          <h3 class="research-directions">Experiments and writing</h3>
-          <article class="research-card">
+          <h3 class="research-directions" id="current-research">Work in progress</h3>
+          <article class="research-card" id="false-consensus">
             <p class="paper-status">Experiment in progress</p>
-            <h4>When does aggregation produce false consensus?</h4>
-            <p>I’m comparing summaries generated from clustered reason trees with direct summaries of equivalent prose. Hand-checked trees let me study aggregation separately from extraction. The synthetic cases vary whether people share a concern, an explanation, or a preferred action.</p>
-            <p>I assess lost distinctions, unsupported claims, and traceability to individual accounts. Whether participants recognize their own reasoning in the result requires a separate human study.</p>
+            <h4>When does AI overstate agreement?</h4>
+            <p>Two people can support the same proposal for different reasons. Does an AI summary attribute one person’s reasoning to both?</p>
+            <p>Using synthetic accounts of migration from Honduras, I’m comparing direct summaries of interview text with summaries of clustered, hand-checked reason trees. I track omitted objections and unsupported claims of agreement, then check whether each claim can be traced to a specific account.</p>
           </article>
-          <article class="research-card">
-            <p class="paper-status">Early exploration</p>
-            <h4>Can an agent revise a conclusion when the evidence changes?</h4>
-            <p>I’m exploring a test for <a href="https://arxiv.org/abs/2512.24601">recursive language models</a> that revisit sections of a long interview record. If a participant corrects an earlier statement, can the model locate the correction, revise claims that depend on it, and leave unrelated conclusions intact?</p>
+          <article class="research-card" id="specification">
+            <p class="paper-status">Paper in progress</p>
+            <h4>Specification and verification for AI agents</h4>
+            <p>What must an agent verify before it can act on someone’s behalf? A person might say they would use a service if it offered evening hours. An agent could cite that passage accurately and still misrepresent them as endorsing a daytime program.</p>
+            <p>I’m writing about how to specify three separate requirements: tracing a claim to its source, establishing that the source supports it, and verifying the agent’s authority to act.</p>
           </article>
-          <article class="research-card">
-            <p class="paper-status">Writing in progress</p>
-            <h4>Specification and verification</h4>
-            <p>Software can verify that every claim links to a source. Whether the source supports the claim is a different question. I’m examining how to specify both requirements and where verification still depends on human judgment.</p>
-          </article>
-          <article class="research-card">
+          <h3 class="research-directions">Outlines and proposed experiments</h3>
+          <article class="research-card" id="legal-reflexivity">
             <p class="paper-status">Paper outline</p>
-            <h4>Delegation and agenda setting</h4>
-            <p><a href="https://arxiv.org/abs/2112.07509">Liquid democracy</a> lets people vote directly or choose a delegate. What happens when they delegate an earlier task to an AI agent: deciding which proposals reach a vote? I’m examining how participants could challenge omissions and withdraw that mandate.</p>
+            <h4>AI and legal reflexivity</h4>
+            <p>An intake office records a missed appointment. A protection worker hears that the route was unsafe. What happens when an AI system translates both accounts into a single administrative decision?</p>
+            <p>Drawing on Teubner’s theory of reflexive law, I ask how people affected by a decision could challenge the rule behind it. Correcting one file leaves the next person subject to the same rule.</p>
+          </article>
+          <article class="research-card" id="recursive-search">
+            <p class="paper-status">Proposed experiment</p>
+            <h4>Where should recursive agents spend their compute?</h4>
+            <p>I’m exploring whether <a href="https://arxiv.org/abs/2512.24601">recursive language models</a> could avoid redundant searches. The idea is to run several shallow searches, cluster their exploration trees, then deepen selected branches that pursue distinct leads.</p>
+            <p>I’d compare this strategy with standard recursion on <a href="https://arxiv.org/abs/2511.02817">OOLONG</a> tasks, measuring accuracy at the same inference budget, including the cost of clustering.</p>
           </article>
         </div>
       </div>
