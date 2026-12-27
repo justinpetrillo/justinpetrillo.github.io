@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Justin Petrillo’s work on AI, collective action, and the formation of publics. Explore Lifeworld System, a prototype for AI-mediated deliberation, and professional work in AI evaluation and data science.">
+  <meta name="description" content="Justin Petrillo’s research on AI and democratic self-organization. Explore Lifeworld System, a prototype for collective decision-making, and work in AI evaluation and data science.">
   <meta name="theme-color" content="#0a1226">
   <title>Justin Petrillo — AI and Democratic Self-Organization</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1226'/%3E%3Cpath d='M17 17h30v8H35v22h-8V25H17z' fill='%237dd3fc'/%3E%3Ccircle cx='46' cy='46' r='6' fill='%23fb923c'/%3E%3C/svg%3E">
@@ -115,7 +115,11 @@
     .case.wide { grid-column: span 12; min-height: 340px; }
     .case.startup { min-height: auto; padding: 28px; }
     .case.startup .case-num { margin-bottom: 24px; }
-    .case.startup h3 { font-size: 1.6rem; }
+    .case.startup h4 { margin: 0; font-size: 1.5rem; line-height: 1.15; letter-spacing: -.025em; }
+    .background-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1.25rem; }
+    .background-notes p { margin: 0; color: var(--muted); max-width: 66ch; }
+    .background-notes strong { color: var(--ink); }
+    .venture-title { font-size: 1.35rem; line-height: 1.25; margin: 2rem 0 1rem; }
     .case-num { display: block; margin-bottom: 72px; color: var(--blue); font-size: .76rem; font-weight: 850; letter-spacing: .13em; }
     .case.large .case-num { color: var(--sky); }
     .case h3 { margin: 0; max-width: 620px; font-size: clamp(1.55rem, 3vw, 2.5rem); line-height: 1.08; letter-spacing: -.035em; }
@@ -136,7 +140,7 @@
     .step + .step { padding-left: 28px; border-left: 1px solid #bcc9da; }
     .step .number { color: var(--blue); font-weight: 850; font-size: .78rem; }
     .step h3 { margin: 40px 0 10px; font-size: 1.35rem; line-height: 1.15; letter-spacing: -.025em; }
-    .step p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .step p { margin: 0; color: var(--muted); font-size: 1rem; }
 
     .experience-grid { display: grid; grid-template-columns: .62fr 1.38fr; gap: 80px; }
     .aside-title { position: sticky; top: 110px; align-self: start; }
@@ -273,7 +277,7 @@
         <div>
           <p class="eyebrow">Justin Petrillo · Computational social science &amp; AI</p>
           <h1>Reimagining how we organize ourselves with AI.</h1>
-          <p class="hero-copy">How do people come to recognize a private hardship as a public problem? My independent research explores how AI could help people form a public, deliberate across differences, and create institutions they can hold to account.</p>
+          <p class="hero-copy">People can agree on what to do while disagreeing about why. My independent research explores how AI could help them build institutions on that partial agreement and change the rules as they learn from the consequences.</p>
           <div class="actions">
             <a class="button primary" href="#research">Explore Lifeworld System</a>
             <a class="button secondary" href="#work">Professional work</a>
@@ -327,23 +331,20 @@
       <div class="shell">
         <div class="section-head">
           <p class="kicker">Independent research</p>
-          <h2>AI and the formation of publics</h2>
-          <p class="section-intro">My senior thesis at Yale described the full social process that I’m now building into software: how people interpret individual experiences together, form a public around a shared problem, and create institutions capable of responding to it.</p>
+          <h2>Forming publics with AI</h2>
+          <p class="section-intro">How can the people subject to a rule become the authors of its replacement? I’m studying how AI could help people connect individual accounts of harm, identify the practices behind them, and organize a response.</p>
         </div>
         <div class="research-grid">
           <article class="research-card app-project" id="lifeworld-system">
             <p class="paper-status">Working prototype · Computational democracy</p>
             <h3>Lifeworld System</h3>
-            <p>At Mimely, I first applied the model to mental health. I concentrated on <em>micro-integrations</em>: the exchanges through which people come to understand an experience together. I was concerned with distress arising from <em>lifeworld pathologies</em> such as social isolation and the breakdown of relationships.</p>
-            <p>In Honduras, I co-founded the ALMA Foundation to put the model into practice through a nonprofit reintegration program for returning migrants. We mapped the system and developed components for that setting, including a branching survey to capture how different reasons for migrating intersect.</p>
-            <p>At The New School for Social Research, Andrew Arato advised my master’s thesis on the political economy of violence and migration in Honduras. The thesis combined interpretive field research with a conceptual design for the full digital system. <strong>Lifeworld System is the AI prototype of that design.</strong></p>
-            <h4>Mapping the lifeworld</h4>
-            <p>A survey can record both threats and loss of income as reasons for leaving. It can miss the relationship between them: a threat may have made it impossible to keep working.</p>
-            <p>Where <a href="https://arxiv.org/abs/2306.11932">Polis</a> groups participants by how they vote on statements, Lifeworld compares the reasons people give in their own accounts.</p>
+            <p>I’m developing an algorithm for coordinating action on the basis of <strong>partial consensus</strong>. The prototype uses language models to turn individual interviews into maps of people’s reasoning. Participants can compare those maps and identify proposals they support for different reasons.</p>
+            <p>Imagine a reintegration program in Honduras that closes a case after a missed appointment. One returning migrant faces a threat on the route. Another risks losing a job by taking time off. Their circumstances differ, but the same rule turns an absence into exclusion.</p>
+            <p>Tools like <a href="https://arxiv.org/abs/2306.11932">Polis</a> identify opinion groups from votes on statements. Lifeworld starts earlier, when people are still working out what they have in common.</p>
             <ul class="research-list">
-              <li><strong>AI-generated reason trees</strong> map connections among events, constraints, and reasons for acting. Participants can check each interpretation against the original interview.</li>
-              <li><strong>Tree clustering</strong> compares the meaning of concepts and the structure of their relationships. A cluster suggests a pattern to investigate. It cannot establish a shared cause or speak for the people it groups together.</li>
-              <li><strong>AI-mediated deliberation</strong> gives participants a way to contest the interpretation, propose alternatives, and decide which claims and actions they endorse.</li>
+              <li><strong>AI-generated reason trees</strong> map how each speaker connects events, constraints, and choices. Participants can check whether the model has mistaken a sequence of events for a claim about cause and effect.</li>
+              <li><strong>Tree clustering</strong> compares both the meaning of concepts and the structure of their connections. In this example, the link between an absence and a closed case recurs across otherwise different accounts.</li>
+              <li><strong>AI-mediated deliberation</strong> lets participants challenge the grouping, offer competing explanations, and record which proposals they endorse. Here, they might agree on a right to appeal. I’m <a href="#false-consensus">testing whether the AI preserves their different reasons</a>.</li>
             </ul>
             <div class="product-demo" aria-label="Lifeworld System prototype screens">
               <figure>
@@ -357,37 +358,39 @@
             </div>
             <p><a href="mailto:jjpetrillo@gmail.com?subject=Lifeworld%20System%20demo">Request a demo</a></p>
             <h4>From partial consensus to self-government</h4>
-            <p>People can support the same action for incompatible reasons. I’m developing an algorithm for a non-reductionist social system that can coordinate action on the basis of that partial consensus. I call this model <em>hyperbolic</em>: it preserves distinct lines of reasoning where an <em>elliptical</em> model would collapse them into a single group position.</p>
-            <p>Returning migrants might agree to form a mutual aid association. Their agreement alone cannot authorize the association to speak for all returning migrants. How could a wider public grant, challenge, or withdraw that authority?</p>
-            <p>Drawing on Gunther Teubner’s <a href="https://www.cambridge.org/core/journals/law-and-society-review/article/abs/substantive-and-reflexive-elements-in-modern-law/A134A0835C4C3BDFB06F95B93705BFA5">theory of reflexive law</a>, I ask how those most affected by institutional failures can design new ways of governing themselves. If an intervention reproduces the harm it was meant to prevent, participants should be able to revisit the diagnosis and change the very rules that determined who had a voice and who could act.</p>
+            <p>How does a public become an organization? The returnees could form an association to document closures, draft an appeals procedure, and negotiate with the program. In my design, an <strong>action tree</strong> links a proposal to the commitments people make. A dependency graph captures prerequisites, such as securing members’ approval of a draft before negotiations begin.</p>
+            <p><a href="https://arxiv.org/abs/2112.07509">Liquid democracy</a> lets people vote directly or through a delegate. Lifeworld raises an earlier question: <a href="#specification">who can authorize someone to act for whom?</a> Members can give a delegate a mandate to negotiate for them. That mandate doesn’t extend to all returning migrants.</p>
+            <p>My longer-term goal is a <strong>reflexive social system</strong>. If the association’s own appeal process requires an in-person hearing, it may reproduce the original exclusion. Those affected need a way to change the hearing rule itself.</p>
             <h4>Intellectual foundations</h4>
-            <p>Lifeworld draws on Jürgen Habermas’s work on communicative action and the <a href="https://mitpress.mit.edu/9780262581080/the-structural-transformation-of-the-public-sphere/">public sphere</a>, and on Jean L. Cohen and Andrew Arato’s account of <a href="https://mitpress.mit.edu/9780262031776/civil-society-and-political-theory/">civil society</a> as a site of democratic self-organization.</p>
-            <p>At CUNY, I tested a tool for principal component analysis in phylogenetic tree space. That work left me with a computational question: how can we compare branching structures without losing the relationships that distinguish them?</p>
+            <p>I draw on Jürgen Habermas’s work on communicative action and the <a href="https://mitpress.mit.edu/9780262581080/the-structural-transformation-of-the-public-sphere/">public sphere</a> and on Jean L. Cohen and Andrew Arato’s account of <a href="https://mitpress.mit.edu/9780262031776/civil-society-and-political-theory/">civil society</a>. Both inform my interest in how people turn the disruptions of everyday life into public claims.</p>
+            <p><strong>AI and autopoiesis.</strong> In Niklas Luhmann’s <a href="https://doi.org/10.1017/9781108560672">account of organizations</a>, an organization sustains itself through decisions that make further decisions possible. A charter establishes who may negotiate. Negotiations produce terms that members must decide whether to accept. Could an AI help members track how each decision changes what they can do next?</p>
+            <p>Gunther Teubner’s <a href="https://www.cambridge.org/core/journals/law-and-society-review/article/abs/substantive-and-reflexive-elements-in-modern-law/A134A0835C4C3BDFB06F95B93705BFA5">reflexive law</a> raises a further question: could AI help people trace a recurring harm back to the rule that produces it and initiate a review of that rule?</p>
             <details class="reading">
-              <summary>Further reading on the lifeworld and publics</summary>
-              <p>David Hyder and Hans-Jörg Rheinberger’s edited volume <a href="https://academic.oup.com/stanford-scholarship-online/book/16915"><cite>Science and the Life-World</cite></a> revisits Husserl’s inquiry into the relation between scientific abstraction and everyday experience. For Lifeworld, the question is what happens when the categories a model extracts from an interview begin to stand in for the experience they describe.</p>
-              <p>Christopher Le Dantec and Carl DiSalvo’s <a href="https://doi.org/10.1177/0306312712471581">work on the formation of publics</a> asks how participatory design can help a public come into being. That question changes what we ask of software: can it help people organize around a problem they have yet to name?</p>
+              <summary>Partial consensus, the lifeworld, and participatory design</summary>
+              <p>I call my model of coordination <em>hyperbolic</em>: distinct lines of reasoning can support the same commitment and remain open to dispute. I use <em>elliptical</em> for the contrasting move of reducing them to one group position.</p>
+              <p>David Hyder and Hans-Jörg Rheinberger’s edited volume <a href="https://academic.oup.com/stanford-scholarship-online/book/16915"><cite>Science and the Life-World</cite></a> revisits Husserl’s inquiry into scientific abstraction and everyday experience. For Lifeworld, the question is what disappears when a model’s categories stand in for the experience a person describes.</p>
+              <p>Christopher Le Dantec and Carl DiSalvo’s work on <a href="https://doi.org/10.1177/0306312712471581">the formation of publics</a> asks how participatory design can help a public come into being. That question motivates the design of the interview itself: who gets to introduce a category the system didn’t anticipate?</p>
             </details>
           </article>
           <h3 class="research-directions" id="current-research">Work in progress</h3>
           <article class="research-card" id="false-consensus">
             <p class="paper-status">Experiment in progress</p>
             <h4>When does AI overstate agreement?</h4>
-            <p>Two people can support the same proposal for different reasons. Does an AI summary attribute one person’s reasoning to both?</p>
+            <p>If two people support a right to appeal, does a summary wrongly attribute one person’s reasons to both?</p>
             <p>Using synthetic accounts of migration from Honduras, I’m comparing direct summaries of interview text with summaries of clustered, hand-checked reason trees. I track omitted objections and unsupported claims of agreement, then check whether each claim can be traced to a specific account.</p>
           </article>
           <article class="research-card" id="specification">
             <p class="paper-status">Paper in progress</p>
             <h4>Specification and verification for AI agents</h4>
-            <p>What must an agent verify before it can act on someone’s behalf? A person might say they would use a service if it offered evening hours. An agent could cite that passage accurately and still misrepresent them as endorsing a daytime program.</p>
+            <p>Suppose an agent cites a member’s support for an appeals process and signs a petition in their name. The citation can be accurate even when the signature is unauthorized.</p>
             <p>I’m writing about how to specify three separate requirements: tracing a claim to its source, establishing that the source supports it, and verifying the agent’s authority to act.</p>
           </article>
           <h3 class="research-directions">Outlines and proposed experiments</h3>
           <article class="research-card" id="legal-reflexivity">
             <p class="paper-status">Paper outline</p>
             <h4>AI and legal reflexivity</h4>
-            <p>An intake office records a missed appointment. A protection worker hears that the route was unsafe. What happens when an AI system translates both accounts into a single administrative decision?</p>
-            <p>Drawing on Teubner’s theory of reflexive law, I ask how people affected by a decision could challenge the rule behind it. Correcting one file leaves the next person subject to the same rule.</p>
+            <p>An intake office records an absence. A protection worker records a threat. A language model can translate both accounts into a common case file. Whose interpretation then governs access to services?</p>
+            <p>I’m outlining how institutions could preserve competing interpretations and give people a way to challenge the categories that shape decisions across cases.</p>
           </article>
           <article class="research-card" id="recursive-search">
             <p class="paper-status">Proposed experiment</p>
@@ -401,18 +404,23 @@
 
     <section class="section shell foundations" id="foundations" aria-labelledby="foundations-title">
       <div class="section-head">
-        <p class="kicker">Earlier ventures</p>
-        <h2 id="foundations-title">Five years across two startups.</h2>
+        <p class="kicker">Background</p>
+        <h2 id="foundations-title">The research behind Lifeworld</h2>
       </div>
+      <div class="background-notes">
+        <p><strong>Political theory and fieldwork.</strong> My senior thesis at Yale described how people interpret experiences together, form a public, and create institutions. At The New School for Social Research, Andrew Arato advised my master’s thesis, which combined interpretive fieldwork on violence and migration in Honduras with a conceptual design for the full digital system.</p>
+        <p><strong>Comparing trees.</strong> At CUNY, I tested a tool for principal component analysis in the space of phylogenetic trees. That work suggested a computational question for Lifeworld: how much do we miss when we compare the topics in two accounts but ignore how each speaker connects them?</p>
+      </div>
+      <h3 class="venture-title">Five years across two ventures</h3>
       <div class="work-grid">
         <article class="case half startup" id="mimely">
-          <h3>Mimely / Sociable Health</h3>
-          <p>I co-founded a peer-support platform and led development through beta. We decided against launch because we could not reliably mitigate the risk of harmful mental-health advice.</p>
+          <h4>Mimely / Sociable Health</h4>
+          <p>I co-founded a peer-support platform to explore how people make sense of distress rooted in isolation or strained relationships. I focused on <em>micro-integrations</em>: exchanges in which peers offer and correct interpretations of an experience. I led development through beta. We decided against launch because we couldn’t reliably prevent harmful mental health advice.</p>
         </article>
         <article class="case half startup" id="alma">
-          <h3>ALMA Foundation</h3>
-          <p>I co-founded ALMA and worked with health specialists and engineers on a reintegration program for returning migrants in Honduras. I developed partnerships and designed a system for coordinating intake and services.</p>
-          <a class="text-link" href="https://www.foundationalma.org/">Project website <span aria-hidden="true">↗</span></a>
+          <h4>ALMA Foundation</h4>
+          <p>I co-founded a nonprofit in Honduras to support returning migrants. We applied the model to reintegration. I designed a branching survey to capture how people’s reasons for migrating intersected, then worked with health specialists and engineers to map how providers could coordinate services.</p>
+          <a class="text-link" href="https://www.foundationalma.org/">ALMA project website</a>
         </article>
       </div>
     </section>
@@ -424,10 +432,10 @@
           <h2 id="approach-title">How I design an evaluation</h2>
         </div>
         <div class="flow">
-          <div class="step"><span class="number">01</span><h3>Define the claim</h3><p>What would a successful result justify doing, and for whom?</p></div>
-          <div class="step"><span class="number">02</span><h3>Choose a comparison</h3><p>What simpler method or existing practice should the system improve on?</p></div>
-          <div class="step"><span class="number">03</span><h3>Isolate failures</h3><p>Vary one feature of a case at a time and trace errors to the stage that introduced them.</p></div>
-          <div class="step"><span class="number">04</span><h3>Test the consequence</h3><p>Use field evidence or controlled experiments to find out whether better scores translate into better outcomes.</p></div>
+          <div class="step"><span class="number">01</span><h3>Define the claim</h3><p>What should a good result establish? For Lifeworld, a reader should be able to tell who supported a proposal, why, and on what conditions.</p></div>
+          <div class="step"><span class="number">02</span><h3>Choose a comparison</h3><p>Start with the simplest credible alternative. Would a direct summary of the interviews preserve the same distinctions?</p></div>
+          <div class="step"><span class="number">03</span><h3>Isolate failures</h3><p>Change one speaker’s reason while keeping the proposal fixed. Check whether the summary also changes what it attributes to other speakers.</p></div>
+          <div class="step"><span class="number">04</span><h3>Test the consequence</h3><p>A future participant study would ask whether people can correct a misreading and see that correction reflected in a revised proposal.</p></div>
         </div>
       </div>
     </section>
